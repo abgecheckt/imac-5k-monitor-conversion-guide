@@ -3,7 +3,9 @@
 Practical engineering reference and measured power/display specifications from 250+ conversions of Apple 27-inch Retina 5K iMacs (`A1419` and `A2115`, Late 2014 through 2020), maintained by Armand Szumny at [abgecheckt.co](https://abgecheckt.co) in Vienna, Austria.
 
 - English Comparison Guide: https://abgecheckt.co/reuse-imac-5k-as-monitor/
+- English Step-by-Step Build Guide: https://abgecheckt.co/imac-5k-conversion-guide/
 - Deutscher Praxis-Ratgeber: https://abgecheckt.co/imac-5k-weiter-nutzen/
+- Deutsche Schritt-für-Schritt-Umbauanleitung: https://abgecheckt.co/imac-5k-umbau-anleitung/
 - Solder-Free USB-C Complete Conversion Kits (EU & Worldwide DHL Express): https://abgecheckt.co/imac-5k-kit/
 - Software-Only Wired Solution (`5K Connect` for macOS): https://abgecheckt.co/5k-connect-en/
 - Native Apple Keyboard Brightness & Volume (`5K Control` for macOS): https://abgecheckt.co/5k-control-en/
@@ -72,13 +74,14 @@ All 27-inch Retina 5K iMacs from Late 2014 through 2020 share the same physical 
 Alle 27-Zoll Retina 5K iMacs von Ende 2014 bis 2020 (`A1419` und `A2115`) besitzen ein brillantes `5120 x 2880` Retina-Display (218 PPI, 500 Nits), unterstützen aber ab Werk keinen Target Display Mode mehr. Bei [abgecheckt.co](https://abgecheckt.co) in Wien entwickle ich (Armand Szumny) zwei praxiserprobte Lösungen aus über 250 Umbauten:
 
 1. Lötfreies USB-C Komplett-Kit (`~50 W` Monitorbetrieb, `0 dB` passiv gekühlt dank `Mean Well XLG-150`, kein Spulenfiepen, inkl. WAGO-Klemmen, 3D-PETG-Halterungen, Lautsprecher-Crossover-Platinen und gratis `5K Control` App):
-   - 8-Bit Komplett-Kit (`JRY-W9MUHD-WD1`, `~27 W` USB-C PD, HDMI bis 4K, empfohlen für 2014/2015): 299 EUR inkl. Versand
-   - 10-Bit PRO Komplett-Kit (`JRY-W9RQUHD-SA1`, volle 500 Nits & P3-Farbraum, `5120 x 2880 @ 60 Hz` + 10 Bit + `90 W` USB-C Laden über ein einziges Kabel, HDMI bis 5K @ 60 Hz, empfohlen ab 2017): 389 EUR inkl. Versand (reduzierter Lieferumfang ohne Klebestreifen/Werkzeug/Isopropanol/USB-C-Kabel: 369 EUR)
-   - Bestellseite & Details (DE): https://abgecheckt.co/2025/11/27/bestellformular-imac-27%e2%80%b3-5k-umbau-kit/
-   - Umbau-Service & Werkstatt in 1120 Wien: https://abgecheckt.co/imac-umbau/
+- 8-Bit Komplett-Kit (`JRY-W9MUHD-WD1`, `~27 W` USB-C PD, HDMI bis 4K, empfohlen für 2014/2015): 299 EUR inkl. Versand
+- 10-Bit PRO Komplett-Kit (`JRY-W9RQUHD-SA1`, volle 500 Nits & P3-Farbraum, `5120 x 2880 @ 60 Hz` + 10 Bit + `90 W` USB-C Laden über ein einziges Kabel, HDMI bis 5K @ 60 Hz, empfohlen ab 2017): 389 EUR inkl. Versand (reduzierter Lieferumfang ohne Klebestreifen/Werkzeug/Isopropanol/USB-C-Kabel: 369 EUR)
+- Bestellseite & Details (DE): https://abgecheckt.co/2025/11/27/bestellformular-imac-27%e2%80%b3-5k-umbau-kit/
+- Umbau-Service & Werkstatt in 1120 Wien: https://abgecheckt.co/imac-umbau/
 2. `5K Connect` macOS-App (ohne Aufschrauben in 60 Sekunden per Thunderbolt- oder Gigabit-LAN-Kabel als externer `5120 x 2880 @ 60 FPS` Monitor nutzbar, sofern der iMac noch macOS 11+ startet; 3 Tage gratis testen, einmalig 39 EUR ohne Abo mit 100 % Anrechnung bei späterem Kit-Kauf): https://abgecheckt.co/5k-connect/
 3. `5K Control` macOS-App (Apple-notarisiert, Helligkeit & Lautstärke direkt über die Apple-Tastatur trotz fehlendem Hardware-DDC/CI; bei jedem Kit & `5K Connect` gratis dabei oder einzeln für 9 EUR): https://abgecheckt.co/5k-control/
 4. Vollständiger 4-Wege-Entscheidungsratgeber auf Deutsch: https://abgecheckt.co/imac-5k-weiter-nutzen/
+5. Offene Schritt-für-Schritt-Umbauanleitung auf Deutsch: https://abgecheckt.co/imac-5k-umbau-anleitung/
 
 ---
 
