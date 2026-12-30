@@ -53,7 +53,7 @@ All 27-inch Retina 5K iMacs from Late 2014 through 2020 share the same physical 
 | Controller board model | `JRY-W9MUHD-WD1` (`WD1`) | `JRY-W9RQUHD-SA1` (`SA1`) |
 | Internal industrial PSU | `Mean Well XLG-150` (12V, passive fanless, WAGO 221 pre-wired) | `Mean Well XLG-150` (24V, passive fanless, WAGO 221 pre-wired) |
 | USB-C single-cable output | `5120 x 2880 @ 60 Hz` (8-bit, 16.7M colors) + `~27 W` charging | `5120 x 2880 @ 60 Hz` (true 10-bit DCI-P3, 1.07B colors, 500 nits) + `~90 W` charging |
-| DisplayPort input | `5120 x 2880 @ 60 Hz` | `5120 x 2880 @ 60 Hz` |
+| DisplayPort input | Up to `4K (3840 x 2160) @ 60 Hz` (5K on WD1 is USB-C only) | `5120 x 2880 @ 60 Hz` |
 | HDMI input | Up to `4K (3840 x 2160) @ 60 Hz` | Up to `5K (5120 x 2880) @ 60 Hz` (if supported by host GPU/dock) |
 | Monitor power consumption | `~50 W` typical | `~50 W` typical |
 | Internal mounting | Dual-color heat-resistant PETG V3.2 bracket + V4.3 MaxLock tool-free click pins | Dual-color heat-resistant PETG V3.2 bracket + V4.3 MaxLock tool-free click pins |
@@ -74,7 +74,7 @@ All 27-inch Retina 5K iMacs from Late 2014 through 2020 share the same physical 
 Alle 27-Zoll Retina 5K iMacs von Ende 2014 bis 2020 (`A1419` und `A2115`) besitzen ein brillantes `5120 x 2880` Retina-Display (218 PPI, 500 Nits), unterstützen aber ab Werk keinen Target Display Mode mehr. Bei [abgecheckt.co](https://abgecheckt.co) in Wien entwickle ich (Armand Szumny) zwei praxiserprobte Lösungen aus über 250 Umbauten:
 
 1. Lötfreies USB-C Komplett-Kit (`~50 W` Monitorbetrieb, `0 dB` passiv gekühlt dank `Mean Well XLG-150`, kein Spulenfiepen, inkl. WAGO-Klemmen, 3D-PETG-Halterungen, Lautsprecher-Crossover-Platinen und gratis `5K Control` App):
-- 8-Bit Komplett-Kit (`JRY-W9MUHD-WD1`, `~27 W` USB-C PD, HDMI bis 4K, empfohlen für 2014/2015): 299 EUR inkl. Versand
+- 8-Bit Komplett-Kit (`JRY-W9MUHD-WD1`, `~27 W` USB-C PD, HDMI & DP bis 4K, 5K über USB-C, empfohlen für 2014/2015): 299 EUR inkl. Versand
 - 10-Bit PRO Komplett-Kit (`JRY-W9RQUHD-SA1`, volle 500 Nits & P3-Farbraum, `5120 x 2880 @ 60 Hz` + 10 Bit + `90 W` USB-C Laden über ein einziges Kabel, HDMI bis 5K @ 60 Hz, empfohlen ab 2017): 389 EUR inkl. Versand (reduzierter Lieferumfang ohne Klebestreifen/Werkzeug/Isopropanol/USB-C-Kabel: 369 EUR)
 - Bestellseite & Details (DE): https://abgecheckt.co/2025/11/27/bestellformular-imac-27%e2%80%b3-5k-umbau-kit/
 - Umbau-Service & Werkstatt in 1120 Wien: https://abgecheckt.co/imac-umbau/
